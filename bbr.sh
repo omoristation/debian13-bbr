@@ -31,11 +31,11 @@ net.core.somaxconn = 65535
 net.core.netdev_max_backlog = 65535
 net.ipv4.tcp_max_syn_backlog = 65535
 net.ipv4.tcp_syncookies = 1
+net.ipv4.tcp_synack_retries = 2
 net.ipv4.tcp_fin_timeout = 15
 net.ipv4.tcp_tw_reuse = 1
 net.ipv4.tcp_keepalive_time = 600
 net.ipv4.tcp_fastopen = 3
-net.ipv4.tcp_synack_retries = 2
 
 # 拥塞控制
 net.core.default_qdisc = fq
